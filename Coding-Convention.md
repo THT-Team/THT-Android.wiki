@@ -178,9 +178,9 @@ String 작성 시 주석을 통해 String이 사용되는 곳을 명시한다.
 <string name="menu_remind">평가 및 회고</string>
 <string name="menu_my">My</string>
 
-<!--Toolbar Title-->
-<string name="title_search">검색</string>
-<string name="title_settings">환경설정</string>
+<!--재사용성 단어는 키워드-->
+<string name="search">검색</string>
+<string name="settings">환경설정</string>
 
 <!--Dialog Message-->
 <string name="msg_login">로그인하시겠습니까?</string>
