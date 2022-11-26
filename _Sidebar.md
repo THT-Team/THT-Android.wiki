@@ -7,3 +7,5 @@
 - ⌨ [코딩 컨벤션](https://github.com/THT-Team/THT-Android/wiki/Coding-Convention)
 - 🌳 [Git 컨벤션](https://github.com/THT-Team/THT-Android/wiki/Git-flow)
 
+## ⚙ Setting
+- 🖥 [기술 환경]()
