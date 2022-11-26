@@ -73,13 +73,18 @@ Branch를 생성하기 전 Issue를 먼저 작성한다. Issue 작성 후 생성
 - `main` : 개발이 완료된 산출물이 저장될 공간
 - `dev` : feature 브랜치에서 구현된 기능들이 merge될 브랜치
 - `feature` : 기능을 개발하는 브랜치, 이슈별/작업별로 브랜치를 생성하여 기능을 개발한다
+- `hotfix` : main에서 발생한 오류 수정하는 경우
+- `fix` : dev에서 발생한 오류 수정하는 경우
+- `refactor` : 기능은 동일시하되 코드 개선하는 경우
+- `modify` : 기능 수정 및 변경이 일어나는 경우
+
 
 #### 1.2.3. 예시
 
 ```
 main
 develop
-feature/#10
+feature/#10_login
 ```
 
 <br>
@@ -118,40 +123,40 @@ Commit Message는 영어로 작성하는 것을 원칙으로 하되, 의미 전�
 
 `[<PREFIX>] <Issue_Number> - <Description>` 의 양식을 준수한다.
 
-- **Fix** : 버그, 오류 해결
-   `[Fix] #10 - callback error`
-- **Add** : Feat 이외의 부수적인 코드 추가, 라이브러리 추가, 새로운 View나 Activity 생성
-   `[Add] #11 - LoginActivity`
-   `[ADd] #12 - CircleImageView Library`
-- **Feature** : 새로운 기능 구현
-   `[Feature] #11 - google login`
-- **Remove** : 쓸모없는 코드 삭제
-   `[Remove] #12 - unnecessary import package`
-- **Docs** : README나 WIKI 등의 문서 개정
-   `[Docs] update readme`
-- **Refactor** : 내부 로직은 변경 하지 않고 기존의 코드를 개선하는 리팩토링 시, 패키지 구조 변경, 파일 이동
-   `[Refactor] #15 - MVP architecture to MVVM`
-- **Rename** : 변수, 파일등의 이름 수정
-   `[Rename] #30 - rename MainActivity to SplashActivity`
-- **Chore** : 그 이외의 잡일/ 버전 코드 수정, reformat 등, 디버깅 코드 제거
-   `[Chore] #20 - delete unnecessary import package`
-   `[Chore] #21 - reformat MainActivity`
-- **Modify** : 기능에 대한 수정
-   `[Modify] #30 - use constraintlayout in activity_main.xml`
-- **Test** : 테스트 코드 추가
+- **fix** : 버그, 오류 해결
+   `fix: #10 - callback error`
+- **add** : Feat 이외의 부수적인 코드 추가, 라이브러리 추가, 새로운 View나 Activity 생성
+   `add: #11 - LoginActivity`
+   `add: #12 - CircleImageView Library`
+- **feat** : 새로운 기능 구현
+   `feat: #11 - google login`
+- **remove** : 쓸모없는 코드 삭제
+   `remove: #12 - unnecessary import package`
+- **docs** : README나 WIKI 등의 문서 개정
+   `docs: update readme`
+- **refactor** : 내부 로직은 변경 하지 않고 기존의 코드를 개선하는 리팩토링 시, 패키지 구조 변경, 파일 이동
+   `refactor: #15 - MVP architecture to MVVM`
+- **rename** : 변수, 파일등의 이름 수정
+   `rename: #30 - rename MainActivity to SplashActivity`
+- **chore** : 그 이외의 잡일/ 버전 코드 수정, reformat 등, 디버깅 코드 제거
+   `chore: #20 - delete unnecessary import package`
+   `chore: #21 - reformat MainActivity`
+- **modify** : 기능에 대한 수정
+   `modify: #30 - use constraintlayout in activity_main.xml`
+- **test** : 테스트 코드 추가
 
 
 
 #### 1.4.2. 예시
 
 ```
-[접두어] #이슈번호 - 내용<br>
+접두어: #이슈번호 - 내용<br>
 세부내용<br>
 각주<br>
 ```
 
 ```
-[FEATURE] #11 - google login
+feat: #11 - google login
 
 - Use Firebase Auth (http://example.com/reference)
 - Need refactor code
