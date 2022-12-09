@@ -7,4 +7,4 @@
 - 🌳 [Git 컨벤션](https://github.com/THT-Team/THT-Android/wiki/Git-flow)
 
 ## ⚙ Setting
-- 🖥 [기술 환경]()
+- 🖥 [기술 환경](https://github.com/THT-Team/THT-Android/wiki/%EA%B8%B0%EC%88%A0-%ED%99%98%EA%B2%BD)
